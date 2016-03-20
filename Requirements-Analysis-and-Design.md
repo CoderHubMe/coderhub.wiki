@@ -8,7 +8,7 @@ Devun Schmutzler, Seth vonSeggern, Aaron Whaley
 
 ### Requirements and Assignment
 
-| Requirement | Functional/Non-Functional | User/System/Other | Section | Priority | Assignment |
+| Requirement | Functionality | User/System | Section | Priority | Assignment |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------|--------------------|----------|------------------|
 | The system will not provide adequate protection of user data | Non-Functional | System | Administration | 10 | N/A |
 | The system will not promise a level of uptime. Maintenance and updates will not be regularly shceduled, and users will not recieve advanced notice of down-time. | Non-Functional | System | Administration | 10 | N/A |
