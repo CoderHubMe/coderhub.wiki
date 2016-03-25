@@ -1,4 +1,6 @@
-# <p align="center">Change Log</p>
+<p align="center">
+# Change Log
+</p>
 
 ## 3/25/2015 - Version 0.1.2
 * Screen Sketches Added
