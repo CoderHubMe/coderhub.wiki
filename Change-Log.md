@@ -1,6 +1,4 @@
-<p style="text-align: center;">
-<h1>Change Log</h1>
-</p>
+# Change Log
 
 ## 3/25/2015 - Version 0.1.2
 * Screen Sketches Added
