@@ -1,5 +1,3 @@
-# Change Log
-
 ## 3/25/2015 - Version 0.1.2
 * Screen Sketches Added
 * Minor ERD changes
