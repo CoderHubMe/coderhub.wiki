@@ -1,9 +1,6 @@
 * [[Change Log]]
-
 * [[Glossary]]
-
 * [[External Resources]]
-
 * [[Requirements Analysis]]
  * [[Administration]]
  * [[Companies]]
@@ -14,12 +11,10 @@
  * [[Resume]]
  * [[System]]
  * [[User Input]]
-
 * [[Software Design]]
  * [[Screens]]
  * [[Database ERD]]
  * [[Database DDL]]
-
 * [[Test Documentation]]
  * [[User Acceptance Tests]]
   * [[User Acceptance Scenarios]]
