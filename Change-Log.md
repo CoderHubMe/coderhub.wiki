@@ -1,5 +1,5 @@
 <p align="center">
-# Change Log
+<h1>Change Log</h1>
 </p>
 
 ## 3/25/2015 - Version 0.1.2
